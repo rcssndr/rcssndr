@@ -1,4 +1,4 @@
-# Hello, this is Yona!
+# Hello, I'm Yona!
 BS Computer Science undergraduate at UP Visayas <br>
 
 # Tech Stack:
