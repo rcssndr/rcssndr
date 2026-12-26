@@ -49,13 +49,3 @@
 </div>
 
 ###
-
-<br>
-
-###
-
-<div data-importer="stats" align="center">
-  <img src="https://raw.githubusercontent.com/rcssndr/rcssndr/stats-output/stats.svg?hide_title=true&hide_rank=true&show_icons=true&include_all_commits=true&count_private=true&disable_animations=true&theme=monokai&locale=en&hide_border=false&order=1&custom_title=My%20Github%20Stats" height="100" alt="stats graph"  />
-</div>
-
-###
